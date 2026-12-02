@@ -1,6 +1,6 @@
 const express = require('express');
 const mongoose = require('mongoose');
-const Produto = require('../models/Produto');
+const Produto = require('../model/Produto');
 
 const router = express.Router();
 
